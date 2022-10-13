@@ -10,15 +10,15 @@ If the JSON is tagged with type "client", it will focus on retrieving informatio
 
 \* is Optional but can be used to not get unnecessary amount of data and reduce the time for the response
 
-And example of a JSON format that will be sent back would look like this:
+And example of a JSON format for the information of room C220 and C221 will look like this:
 ```JSON
 {
-C220:[{
-Time: 13-10-2022T00:00,
-Temp: 23.5
-}....],
-C221:[...],
-etc..
+C220:[
+  {Time: 13-10-2022T00:00,
+  Temp: 23.5
+  } ....
+ ],
+C221:[...]
 }
 ```
 ## Sensor type
