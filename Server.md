@@ -13,12 +13,12 @@ If the JSON is tagged with type "client", it will focus on retrieving informatio
 And example of a JSON format for the information of room C220 and C221 will look like this:
 ```JSON
 {
-C220:[
-  {Time: 13-10-2022T00:00,
-  Temp: 23.5
+"C220":[
+  {"Time": "13-10-2022T00:00",
+  "Temp": 23.5
   } ....
  ],
-C221:[...]
+"C221":[...]
 }
 ```
 ## Sensor type
