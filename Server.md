@@ -10,17 +10,23 @@ If the JSON is tagged with type "client", it will focus on retrieving informatio
 
 \* is Optional but can be used to not get unnecessary amount of data and reduce the time for the response
 
-And example of a JSON format for the information of room C220 and C221 will look like this:
+And example of a JSON format for the information of room C220 and C221 will look like this between the time period 00:00-00:01 on the 13 of October would look like this:
 ```JSON
 {
 "C220":[
   {"Time": "13-10-2022T00:00",
   "Temp": 23.5
-  } 
+  },
+  {"Time": "13-10-2022T00:01",
+   "Temp": 22
+  }
  ],
 "C221":[
   {"Time": "13-10-2022T00:00",
    "Temp": 13
+  },
+  {"Time": "13-10-2022T00:01",
+   "Temp": 15
   }
  ]
 }
