@@ -10,8 +10,8 @@ If the JSON is tagged with type "client", it will focus on retrieving informatio
 
 \* is Optional but can be used to not get unnecessary amount of data and reduce the time for the response
 
-## Node type
-If the JSON is tagged with type "node" it will check if the node's mac Address is within it's database. If it are it will look for the following information within:
+## Sensor type
+If the JSON is tagged with type "sensor" it will check if the node's mac Address is within it's database. If it is the server will look for the following information within the packet:
 
 - Temp: A int value
 
