@@ -1,9 +1,7 @@
-# Server
-
-## Packets allowed
+# Packets allowed
 The packets need to be sent with JSON-format with a indicator of what kind it is. The server will check for a type tag that needs to be either the value "sensor" or "client".
 
-### Client type
+## Client type
 If the JSON is tagged with type "client", it will focus on retrieving information from the DB. The different values that will be supported are:
 
 - Room: List with different room IDs it needs 
@@ -12,7 +10,7 @@ If the JSON is tagged with type "client", it will focus on retrieving informatio
 
 \* is Optional but can be used to not get unnecessary amount of data and reduce the time for the response
 
-### Node type
+## Node type
 If the JSON is tagged with type "node" it will check if the node's mac Address is within it's database. If it are it will look for the following information within:
 
 - Temp: A int value
