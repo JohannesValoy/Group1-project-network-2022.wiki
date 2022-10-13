@@ -6,6 +6,14 @@ The packets need to be sent with JSON-format with a indicator of what kind it is
 ### Client type
 If the JSON is tagged with type "client", it will focus on retrieving information from the DB. The different values that will be supported are:
 
-- Room: List with different room IDs
-- AfterTime: A time date in the format dd-mm-yyyy::hh:mm or simply dd-mm-yyyy
-- BeforeTime: Same time date as in the previous format
+- Room: List with different room IDs it needs 
+- AfterTime*: A time date in the format dd-mm-yyyy::hh:mm or simply dd-mm-yyyy
+- BeforeTime*: Same time date as in the previous format
+
+* is Optional
+
+### Node type
+If the JSON is tagged with type "node" it will check if the node's mac Address is within it's database. If it are it will look for the following information within:
+
+- Temp: A int value
+
