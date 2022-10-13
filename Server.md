@@ -16,9 +16,13 @@ And example of a JSON format for the information of room C220 and C221 will look
 "C220":[
   {"Time": "13-10-2022T00:00",
   "Temp": 23.5
-  } ....
+  } 
  ],
-"C221":[...]
+"C221":[
+  {"Time": "13-10-2022T00:00",
+   "Temp": 13
+  }
+ ]
 }
 ```
 ## Sensor type
