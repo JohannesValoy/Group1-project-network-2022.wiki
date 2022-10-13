@@ -4,12 +4,23 @@ The packets need to be sent with JSON-format with a indicator of what kind it is
 ## Client type
 If the JSON is tagged with type "client", it will focus on retrieving information from the DB. The different values that will be supported are:
 
-- Room: List with different room IDs it needs 
+- Room: List with different room IDs to recieve data from
 - AfterTime*: A time date in the format dd-mm-yyyyThh:mm or simply dd-mm-yyyy
 - BeforeTime*: Same time date as in the previous format
 
 \* is Optional but can be used to not get unnecessary amount of data and reduce the time for the response
 
+And example of a JSON format that will be sent back would look like this:
+```JSON
+{
+C220:[{
+Time: 13-10-2022T00:00,
+Temp: 23.5
+}....],
+C221:[...],
+etc..
+}
+```
 ## Sensor type
 If the JSON is tagged with type "sensor" it will check if the node's mac Address is within it's database. If it is the server will look for the following information within the packet:
 
