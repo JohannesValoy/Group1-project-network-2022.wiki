@@ -26,7 +26,7 @@ And example of a JSON format sent back for the information of room C220 and C221
   },
   {"Time": "13-10-2022T00:01",
    "Temp": 15
-  }]]
+  }]
 }
 ```
 ## Sensor type
