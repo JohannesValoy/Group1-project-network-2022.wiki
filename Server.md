@@ -1,6 +1,17 @@
 # Packets allowed
 The packets need to be sent with JSON-format with a indicator of what kind it is. The server will check for a type tag that needs to be either the value "sensor" or "client".
 
+## The packet to the server
+The packet that should be sent in a JSON format. At minimum it needs to contain a "command" keyword
+```JSON
+{
+"command": "Command Keyword",
+"param1": "Some Parameter",
+"param2": "Some other parameters"
+......
+}
+```
+
 ## Client type
 If the JSON is tagged with type "client", it will focus on retrieving information from the DB. The different values that will be supported are:
 
