@@ -1,21 +1,21 @@
 # Classes in data
-## Root:
+## Root
 * Room
 * Sensor
 * SensorRecord
 * SortByDate
-## Network:
+## Network
 * Message
 * SSLTrustFactory
-### Responses:
+### Responses
 * DataMessage
 * ErrorMessage
 * OKMessage
-### Requests:
+### Requests
 * UpdateMessage
-#### Add:
+#### Add
 * AddMessage
-#### Get:
+#### Get
 * GetMessage
 * GetLogsMessage
 * GetRoomsMessage
