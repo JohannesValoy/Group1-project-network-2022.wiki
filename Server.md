@@ -1,5 +1,3 @@
-# Server
-
 The server consist of mostly 2 parts. The database package that consist of everything needed for communicating with the Database using SQL and the network package which consist of the different network modules setting up the different types.
 
 ## Network
