@@ -1,5 +1,3 @@
-# Client
-
 The Client pacakge is mostly seperated into 2 seperate package's:
 - Network
 - UI
