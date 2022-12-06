@@ -1,6 +1,7 @@
+The Data package consist of classes that both client and server uses.
 
 
-## Classes in data
+## Classes in Data
 ### Root
 * Room
 * Sensor
