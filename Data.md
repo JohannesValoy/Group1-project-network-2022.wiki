@@ -1,5 +1,4 @@
-The Data package consist of classes that both client and server uses.
-
+The Data package consist of multiple classes that both client and server uses.
 
 ## Classes in Data
 ### Root
