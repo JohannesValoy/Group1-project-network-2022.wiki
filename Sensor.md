@@ -1,4 +1,4 @@
-# Sensor
+
 
 This module consist of everything needed to run a sensor. It originally is a copy of the one given by us by our teachers. It consist of the SensorApplication class, and the sensors and network packages.
 
