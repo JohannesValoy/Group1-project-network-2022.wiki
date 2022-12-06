@@ -1,10 +1,10 @@
-The Client package is mostly seperated into 2 seperate package's:
+The Client package is mostly separated into 2 separate package's:
 - Network
 - UI
 
 ## UI
 
-The UI consist of 2 controllers, MainController and RoomWindowController, that the FXML is using, a alerting class called ErrorDialogs and a the server information details window called MultiInputDialog. The client boots up with the MultiInputDialog that asks for the server, port and the credentials is it supposed to use to connect to that server. If it successfully connects it will boot up the main window with different graphs representing different rooms. After a certain timelimit it will send a new request to the server and be sent 
+The UI consist of 2 controllers, MainController and RoomWindowController, that the FXML is using, a alerting class called ErrorDialogs and a the server information details window called MultiInputDialog. The client boots up with the MultiInputDialog that asks for the server, port and the credentials is it supposed to use to connect to that server. If it successfully connects it will boot up the main window with different graphs representing different rooms. After a certain time-limit it will send a new request to the server and be sent 
 
 ## Network
 
